@@ -1,0 +1,11 @@
+main
+*.o
+*.out
+test.o
+test.e
+files/
+test.sh
+qsub.sh
+*.log
+*.tar.gz
+*.zip
